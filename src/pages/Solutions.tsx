@@ -22,7 +22,7 @@ export default function Solutions() {
               Digital Solutions
             </h1>
             <p className="mt-4 text-base text-muted-foreground sm:text-lg">
-              Real-world web platforms and tools built to help teams and customers move faster.
+              Solutions built to solve real-world problems, simplified digitalizations.
             </p>
           </div>
 
