@@ -67,6 +67,17 @@ export interface AchievementItem {
   meta?: string;
 }
 
+export interface SolutionItem {
+  id: string;
+  title: string;
+  role?: string;
+  description: string;
+  url: string;
+  ctaLabel?: string;
+  status?: string;
+  tags?: string[];
+}
+
 export const portfolio = {
   name: "AI/ML Engineer | Technical VA",
   firstName: "Majesty",
@@ -88,9 +99,10 @@ export const portfolio = {
 
   about: `I build digital solutions and digital products. As an AI/ML Engineer and Technical VA, with a creative mindset shaped by my hobby as an artist, I approach technology with curiosity, structure, and innovation — allowing me to tackle problems from both analytical and creative angles. I'm still learning every day, because for me, learning never stops.`,
 
-  email: "hello@majolat2000.com.ng",
+  email: "hello@majesty.ng",
   linkedinUrl: "https://www.linkedin.com/in/majesty-olatimilehin",
   linkedinHandle: "majesty-olatimilehin",
+  githubReposUrl: "https://github.com/majolat2000?tab=repositories",
 
   /** Resume — viewers open the Google Doc directly. */
   resumeUrl: "https://docs.google.com/document/d/1pXHt8mSOz6YBjgafrG-TPbIh-gEJ-S34/edit",
@@ -224,12 +236,26 @@ export const portfolio = {
   /** Professional roles & internships, most recent first. */
   experience: [
     {
+      id: "your-innovation-plug-ta",
+      role: "Technical Assistant",
+      company: "Your Innovation Plug",
+      location: "Lagos, Nigeria",
+      jobType: "Remote",
+      period: "September 2026 – Present",
+      skills: [
+        "WordPress website management",
+        "Calendar management",
+        "Research support",
+        "Clientele management",
+      ],
+    },
+    {
       id: "reeltech-it",
       role: "Information Technology Intern",
       company: "Reeltech Business Solutions Limited",
       location: "Lagos, Nigeria",
       jobType: "Hybrid",
-      period: "Jul 2026 – Present",
+      period: "July 2026 – September 2026",
       skills: ["ERP", "MRP", "Microsoft Dynamics 365 Business Central"],
     },
     {
@@ -761,6 +787,21 @@ export const portfolio = {
       meta: "2025 – 2026",
     },
   ] satisfies AchievementItem[],
+
+  /** Digital solutions built for clients & teams (/solutions). */
+  solutions: [
+    {
+      id: "pdb-homes",
+      title: "1. PDB Homes",
+      role: "Webmaster & Web Developer",
+      description:
+        "Honoured to be their webmaster and web developer, I made consultation bookings and apartment hunting easier for the team and their valued customers.",
+      url: "https://pdbhomes.com.ng/",
+      ctaLabel: "Visit the site",
+      status: "Live",
+      tags: ["Web Development", "Webmaster", "Consultation Bookings", "Real Estate"],
+    },
+  ] satisfies SolutionItem[],
 };
 
 export type SkillGroup = (typeof portfolio.skills)[keyof typeof portfolio.skills];

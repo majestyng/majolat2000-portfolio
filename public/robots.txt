@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://majolat2000.com.ng/sitemap.xml
+Sitemap: https://majesty.ng/sitemap.xml

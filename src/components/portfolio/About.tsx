@@ -138,6 +138,15 @@ export function About() {
                 <span>↗</span>
                 Resume
               </a>
+              <a
+                href={portfolio.githubReposUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="glass-chip inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-foreground/80 transition-all hover:-translate-y-0.5 hover:text-foreground hover:shadow-lg"
+              >
+                <Favicon src={favicons.github} alt="GitHub" size={14} />
+                GitHub
+              </a>
             </div>
           </div>
         </Reveal>
