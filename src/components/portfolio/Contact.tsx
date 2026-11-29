@@ -1,4 +1,4 @@
-import { Mail, Send, Linkedin, FileText, CheckCircle2 } from "lucide-react";
+import { Mail, Send, Linkedin, FileText, CheckCircle2, Github } from "lucide-react";
 import { useForm, ValidationError } from "@formspree/react";
 import { portfolio } from "@/lib/portfolio";
 import { Input } from "@/components/ui/input";
@@ -19,6 +19,13 @@ const channels: Array<{ Icon: React.ElementType; label: string; value: string; h
     label: "LinkedIn",
     value: portfolio.linkedinHandle,
     href: portfolio.linkedinUrl,
+    external: true,
+  },
+  {
+    Icon: Github,
+    label: "GitHub",
+    value: "majolat2000",
+    href: portfolio.githubReposUrl,
     external: true,
   },
 ];
@@ -227,6 +234,15 @@ export function Contact() {
               >
                 <Linkedin className="h-4 w-4" />
                 Connect on LinkedIn
+              </a>
+              <a
+                href={portfolio.githubReposUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="glass inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:shadow-xl"
+              >
+                <Github className="h-4 w-4" />
+                GitHub
               </a>
               <a
                 href={portfolio.resumeUrl}

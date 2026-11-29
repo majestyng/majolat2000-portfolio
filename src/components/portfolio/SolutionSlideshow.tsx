@@ -15,12 +15,20 @@ function SolutionSlide({ item }: { item: SolutionItem }) {
       <Globe className="absolute -bottom-8 -right-8 h-44 w-44 text-indigo-500/[0.07] transition-transform duration-500 group-hover:scale-110" />
 
       <div className="relative flex flex-1 flex-col">
-        {/* Header: icon + title + role + status */}
+        {/* Header: icon/logo + title + role + status */}
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="flex items-center gap-4">
-            <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-indigo-500 to-sky-400 text-white shadow-md ring-4 ring-white/60">
-              <Globe className="h-7 w-7" />
-            </span>
+            {item.image ? (
+              <img
+                src={item.image}
+                alt={item.title}
+                className="h-16 w-16 shrink-0 rounded-2xl object-cover shadow-md ring-2 ring-white/80 bg-white"
+              />
+            ) : (
+              <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-indigo-500 to-sky-400 text-white shadow-md ring-4 ring-white/60">
+                <Globe className="h-7 w-7" />
+              </span>
+            )}
             <div className="min-w-0">
               <h3 className="font-display text-xl font-semibold leading-tight text-foreground sm:text-2xl">
                 {item.title}

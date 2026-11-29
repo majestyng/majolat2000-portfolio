@@ -76,6 +76,7 @@ export interface SolutionItem {
   ctaLabel?: string;
   status?: string;
   tags?: string[];
+  image?: string;
 }
 
 export const portfolio = {
@@ -800,6 +801,7 @@ export const portfolio = {
       ctaLabel: "Visit the site",
       status: "Live",
       tags: ["Web Development", "Webmaster", "Consultation Bookings", "Real Estate"],
+      image: "/pdb-logo.jpeg",
     },
   ] satisfies SolutionItem[],
 };
