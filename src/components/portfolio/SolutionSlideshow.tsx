@@ -70,7 +70,7 @@ function SolutionSlide({ item }: { item: SolutionItem }) {
         )}
 
         {/* Description */}
-        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+        <p className="mt-5 max-w-2xl whitespace-pre-line text-sm leading-relaxed text-muted-foreground sm:text-base">
           {item.description}
         </p>
 

@@ -24,7 +24,7 @@ const channels: Array<{ Icon: React.ElementType; label: string; value: string; h
   {
     Icon: Github,
     label: "GitHub",
-    value: "majolat2000",
+    value: "majestyng",
     href: portfolio.githubReposUrl,
     external: true,
   },

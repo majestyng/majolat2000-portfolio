@@ -103,7 +103,7 @@ export const portfolio = {
   email: "hello@majesty.ng",
   linkedinUrl: "https://www.linkedin.com/in/majesty-olatimilehin",
   linkedinHandle: "majesty-olatimilehin",
-  githubReposUrl: "https://github.com/majolat2000?tab=repositories",
+  githubReposUrl: "https://github.com/majestyng?tab=repositories",
 
   /** Resume — viewers open the Google Doc directly. */
   resumeUrl: "https://docs.google.com/document/d/1pXHt8mSOz6YBjgafrG-TPbIh-gEJ-S34/edit",
@@ -802,6 +802,30 @@ export const portfolio = {
       status: "Live",
       tags: ["Web Development", "Webmaster", "Consultation Bookings", "Real Estate"],
       image: "/pdb-logo.jpeg",
+    },
+    {
+      id: "crawford-pro",
+      title: "2. Crawford PRO",
+      role: "Platform Developer",
+      description:
+        "A representative of Crawford University's Public Relations Office reached out to me to develop a multipurpose platform for the university's digital services.\n\nThe platform is initially launching with two key services:\n\nAutomated Birthday Wishes: A system that sends customised or default automated birthday messages to staff and students on their special days.\n\nStaff ID Card Processing: A digital application system that allows new and existing staff members, both teaching and non-teaching, to sign up, submit their details, and apply for new or updated ID cards reflecting their current designations.",
+      url: "https://crawfordpro.com.ng/",
+      ctaLabel: "Visit the site",
+      status: "Live",
+      tags: ["Web Development", "Automation", "ID Card Processing", "Education"],
+      image: "/crawford-logo.jpeg",
+    },
+    {
+      id: "premavic-schools",
+      title: "3. Premavic Schools",
+      role: "Web Developer",
+      description:
+        "I built a fully functional website for the school, that comes with a portal for staff, students and parents.",
+      url: "https://premavicschools.com/",
+      ctaLabel: "Visit the site",
+      status: "Live",
+      tags: ["Web Development", "School Portal", "Education"],
+      image: "/premavic-logo.jpg",
     },
   ] satisfies SolutionItem[],
 };
