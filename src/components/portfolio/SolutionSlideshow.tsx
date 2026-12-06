@@ -177,7 +177,7 @@ export function SolutionSlideshow({ items }: SolutionSlideshowProps) {
         onKeyDown={handleKeyDown}
         className="cursor-grab overflow-hidden outline-none focus-visible:ring-2 focus-visible:ring-primary/50 active:cursor-grabbing"
       >
-        <div className="flex items-stretch justify-center">
+        <div className={cn("flex items-stretch", items.length === 1 && "justify-center")}>
           {items.map((item) => (
             <div
               key={item.id}
